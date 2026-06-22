@@ -1,0 +1,12 @@
+s={1,2,3,4}
+s1={6,7,8,9,10}
+s.add(5)
+s.update([6,7,8])
+print(s)
+s.remove(3)
+s.discard(6)
+print(s)
+s.difference_update(s1)
+print(s)
+s.intersection(s1)
+print(s)

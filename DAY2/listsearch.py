@@ -1,0 +1,9 @@
+list=[1,2,3,4,5,6,7]
+print(list.index(4))
+list[6]=4
+print(list)
+print(list.count(4))
+list.remove(6)
+x=list.pop()
+print(x)
+print(list)
